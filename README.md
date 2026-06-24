@@ -45,12 +45,6 @@ Layout randomisation is handled by selecting one of six `setContentView` options
 
 ---
 
-## Screenshots
-
-*Add screenshots here showing the game in progress with the prompt visible and the three shapes on screen.*
-
----
-
 ## Installation
 
 Available on the [Google Play Store](https://play.google.com/store/apps/details?id=com.colourshape.colourshape). Requires Android 5.0 (Lollipop) or higher.
