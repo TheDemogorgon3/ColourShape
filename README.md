@@ -57,6 +57,6 @@ Available on the [Google Play Store](https://play.google.com/store/apps/details?
 
 To build from source:
 ```bash
-git clone https://github.com/thedemogorgon3/colour-shape
+git clone https://github.com/thedemogorgon3/colourshape
 ```
 Open in Android Studio and run on a device or emulator.
